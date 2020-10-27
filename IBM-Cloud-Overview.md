@@ -1,6 +1,6 @@
 # IBM Cloud Overview
 
-IBM Cloud provides capabilities similar to those of more prominent public cloud providers like Microsoft Azure and Amazon Web Services.  These templates are derived from a collaboration between the Queen's University Centre for Advanced Computing and IBM Canada that produced proof of concept pipelines to demonstrate that certain classes of traditional HPC workloads could be adapted to run in public clouds using a combination of serverless and transient compute resources.  The primary advantage of these features are that they are massively scalable at low cost and are readily available to researchers.
+[IBM Cloud](https://www.ibm.com/cloud) provides capabilities similar to those of more prominent public cloud providers like [Microsoft Azure](https://azure.microsoft.com/en-ca/overview/) and [Amazon Web Services](https://aws.amazon.com/).  These templates are derived from a collaboration between the [Queen's University](https://www.queensu.ca/) [Centre for Advanced Computing](https://cac.queensu.ca/) and [IBM Canada](https://www.ibm.com/ca-en) that produced proof of concept pipelines to demonstrate that certain classes of traditional HPC workloads could be adapted to run in public clouds using a combination of serverless and transient compute resources.  The primary advantage of these features are that they are massively scalable at low cost and are readily available to researchers.
 
 What follows is a listing of IBM Cloud features utilized by this project, with links to relevant documentation.
 
