@@ -1,5 +1,3 @@
-# Build/Deployment Environment
-
 Developed in a WSL Linux Ubuntu environment using [pipenv](https://pipenv.pypa.io/en/stable/).  Other virtual environment managers for Python, such as [virtualenv](https://virtualenv.pypa.io/en/latest/) or [conda](https://conda.io/en/latest/), are acceptable.  A [requirements.txt](https://github.com/shandy79/cloud-burst-templates) file that is suitable for building and running the [python_clients](https://github.com/shandy79/cloud-burst-templates) scripts is included in the Git repo.
 
 Prerequisite:  a local copy of the Git repo - `git clone https://github.com/shandy79/cloud-burst-templates.git`, or consider creating a new repo from this template repo.  Once cloned, please review the code and documentation and add your own segmentation and analytical code to the designated files.
@@ -9,7 +7,17 @@ Discovering all of the steps required to set up, build, and run this project was
 ## Build Environment
 
 1. Create your IBM Cloud user account in your organizational account space.  Access will be provisioned using the IAM dashboard in the web portal, with the required Access Policies applied.
-   1. Add description of account requirements, including permissions, here.
+   1. Access Policies
+      1. All resource group
+         1. resourceType string equals resource-group
+         1. Role:  Viewer
+      1. All service in all resource groups
+         1. Roles:  Viewer, Operator, Editor, Reader, Writer, Manager
+   1. Cloud Foundry
+      1. Organization:  <your_cloud_foundry_org>
+      1. Region:  US East/Washington DC
+      1. Space:  dev-east
+         1. Space roles:  Developer
 1. Set up your IBM Cloud CLI installation, including the Functions plug-in.  You may wish to do this directly in Windows using PowerShell, or in WSL Ubuntu, or on another Linux installation if that is an option.  Commands required for set up can be found in the [bash_scripts/account_setup_cli.sh](https://github.com/shandy79/cloud-burst-templates) script.  The use of WSL Ubuntu is recommended if you're developing on Windows.
    1. WSL Ubuntu:  https://ubuntu.com/wsl, https://docs.microsoft.com/en-us/windows/wsl/install-win10
    1. Visual Studio Code:  https://code.visualstudio.com/remote-tutorials/wsl/getting-started
