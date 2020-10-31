@@ -1,5 +1,3 @@
-# Application Architecture
-
 In general, the pipeline is event-driven, using JSON documents stored in Cloudant and files stored in COS to maintain the state of processing and the information flowing through the pipeline.  Cloudant serves as the event source, emitting notifications to the Functions upon the creation or update of any JSON document.  Filters are used to route event notifications to the appropriate Functions.  The initial creation of a JSON document representing the pipeline execution and its corresponding input file triggers the execution of the first pipeline step, which is implemented as a Function in Python.  As that Function completes, new segments are created with each segement's JSON document written to Cloudant and data file written to COS.  The pipeline proceeds in this manner until complete.  The typical pipeline might consist of the five steps below, but steps 2-4 may also be repeated for more complex analyses.
 
 ## Order of Pipeline Steps
