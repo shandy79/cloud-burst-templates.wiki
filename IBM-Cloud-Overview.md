@@ -1,8 +1,4 @@
-# IBM Cloud Overview
-
-[IBM Cloud](https://www.ibm.com/cloud) provides capabilities similar to those of more prominent public cloud providers like [Microsoft Azure](https://azure.microsoft.com/en-ca/overview/) and [Amazon Web Services](https://aws.amazon.com/).  These templates are derived from a collaboration between the [Queen's University](https://www.queensu.ca/) [Centre for Advanced Computing](https://cac.queensu.ca/) and [IBM Canada](https://www.ibm.com/ca-en) that produced proof of concept pipelines to demonstrate that certain classes of traditional HPC workloads could be adapted to run in public clouds using a combination of serverless and transient compute resources.  The primary advantage of these features are that they are massively scalable at low cost and are readily available to researchers.
-
-What follows is a listing of IBM Cloud features utilized by this project, with links to relevant documentation.
+[IBM Cloud](https://www.ibm.com/cloud) provides capabilities similar to those of more prominent public cloud providers like [Microsoft Azure](https://azure.microsoft.com/en-ca/overview/) and [Amazon Web Services](https://aws.amazon.com/).  What follows is a listing of IBM Cloud serverless and transient compute resources utilized by this project, with links to relevant documentation.  The primary advantage of these features are that they are massively scalable at low cost and are readily available to researchers.
 
 ## IBM Cloud Features
 
@@ -35,3 +31,9 @@ What follows is a listing of IBM Cloud features utilized by this project, with l
   * Functions Integration:  https://cloud.ibm.com/docs/openwhisk?topic=cloud-functions-pkg_obstorage
   * Aspera Connect:  https://cloud.ibm.com/docs/cloud-object-storage?topic=cloud-object-storage-aspera&programming_language=python
     * Python Library:  https://cloud.ibm.com/docs/cloud-object-storage/libraries?topic=cloud-object-storage-python#python-examples-aspera
+* Transient Virtual Servers:  https://cloud.ibm.com/docs/virtual-servers?topic=virtual-servers-about-vs-transient
+  * Configuring notifications for reclaims of transient virtual servers:  https://cloud.ibm.com/docs/virtual-servers?topic=virtual-servers-configuring-notifications-for-reclaims-of-transient-virtual-servers#configuring-notifications-for-reclaims-of-transient-virtual-servers
+  * Provisioning transient instances:  https://cloud.ibm.com/docs/virtual-servers?topic=virtual-servers-ordering-vs-transient#ordering-vs-transient
+  * SoftLayer API:  https://sldn.softlayer.com/reference/softlayerapi/
+    * SLDN Python Examples:  https://sldn.softlayer.com/python/
+    * SoftLayer API Python Client:  https://github.com/softlayer/softlayer-python
