@@ -37,3 +37,6 @@
   * SoftLayer API:  https://sldn.softlayer.com/reference/softlayerapi/
     * SLDN Python Examples:  https://sldn.softlayer.com/python/
     * SoftLayer API Python Client:  https://github.com/softlayer/softlayer-python
+* Code Engine:  https://cloud.ibm.com/docs/codeengine
+  * Kubernetes:  https://kubernetes.io/docs/home/
+  * Knative:  https://knative.dev/docs/
