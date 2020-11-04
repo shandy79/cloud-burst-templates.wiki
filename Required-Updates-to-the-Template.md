@@ -32,3 +32,8 @@ Given that the contents of this repository represent a template, it is expected 
    1. `#### TODO: Open and read data from raw input file.  Determine data size.` - Add code to perform those operations, making sure your data has been assigned to `local_file_data` and the total length/size of the data is assigned to `local_file_size`.
    1. `#### TODO: Populate segment_data_ary data from local_file_data here!` - Self-explanatory.  Please note that this template assumes that your data is being handled in NumPy arrays.  If you don't want to or can't handle your data this way, additional changes will be required.
    1. `#### TODO: Close the input file if necessary!` - Just a reminder in case this is required
+1. [python_functions/analyze_segment/analyze_segment.py](https://github.com/shandy79/cloud-burst-templates/blob/develop/python_functions/analyze_segment/analyze_segment.py)
+   1. `#### TODO: Define analysis algorithms here.  Return type is assumed to be a NumPy array.`
+1. [python_functions/reassemble_segments/reassemble_segments.py](https://github.com/shandy79/cloud-burst-templates/blob/develop/python_functions/reassemble_segments/reassemble_segments.py)
+   1. `#### TODO: Refine this general pattern to suit your specific case` - Your output data type may require handling more complex than a simple "open-write-close" idiom, or your segments may not have been saved as NumPy arrays.  Tailor the code in this file to match.
+   1. `#### TODO: Output analyzed_segment_data here` - Even if most of your reassembly matches the template, this line in particular should be reviewed
