@@ -5,5 +5,6 @@ This repository contains templates for the creation of research computing pipeli
 1. [[IBM Cloud Overview]]
 1. [[Application Architecture]]
 1. [[Build and Deployment Environment]]
+1. [[Required Updates to the Template]]
 
 The work contained in this repository is a product of the [Queen's University](https://www.queensu.ca/) [Centre for Advanced Computing](https://cac.queensu.ca/), with assistance from [IBM Canada](https://www.ibm.com/ca-en).
